@@ -11,6 +11,10 @@ import Products from './containers/Products';
 import Orders from './containers/Orders';
 import Category from './containers/Category';
 import NewPage from './containers/NewPage';
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	const dispatch = useDispatch();
